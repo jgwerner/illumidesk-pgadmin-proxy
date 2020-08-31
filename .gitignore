@@ -1,5 +1,4 @@
 # IDEs
-.vscode
 
 # Mac stuff
 .DS_Store
@@ -108,7 +107,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -133,3 +131,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+config.bat
+node_modules
